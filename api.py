@@ -74,8 +74,8 @@ api.add_resource(Users, '/api/users/')
 api.add_resource(User, '/api/users/<int:id>')
 
 @app.route('/')
-def home():
-    return '<h1>Flask REST API</h1>'
-
+def hello():
+    return "Hello, Flask!"
+    
 if __name__ == '__main__':
     app.run(debug=True)
